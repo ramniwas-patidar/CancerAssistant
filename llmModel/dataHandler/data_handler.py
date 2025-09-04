@@ -27,7 +27,6 @@ class DataHandler:
         y_train = self.encoder.fit_transform(y_train)
         y_test = self.encoder.transform(y_test)
         
-        print("Data loaded and preprocessed.")
 
         # Convert to tensors
         return (

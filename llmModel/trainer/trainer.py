@@ -23,4 +23,4 @@ class Trainer:
                 self.model.weights.grad.zero_()
                 self.model.bias.grad.zero_()
 
-            print(f"Epoch {epoch+1}, Loss: {loss.item():.4f}")
+            # print(f"Epoch {epoch+1}, Loss: {loss.item():.4f}")
